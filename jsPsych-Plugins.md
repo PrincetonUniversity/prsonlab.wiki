@@ -15,7 +15,7 @@ Used with jspsych-5.0.3
 **Author**: jmildner@princeton.edu  
 <a name="surveytext-JM.surveytext_JM"></a>
 
-###surveytext_JM(trial)
+### surveytext_JM(trial)
 **Kind**: static method of <code>[surveytext-JM](#surveytext-JM)</code>  
 
 | Param | Type | Default | Description |
