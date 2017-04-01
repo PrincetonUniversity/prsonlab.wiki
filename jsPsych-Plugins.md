@@ -1,6 +1,6 @@
 # Overview
 * [jspsych-plugin-surveytext-JM.js](#surveytext-JM): free response trials for long text or yes/no questions.
-* [jspsych-text-timed.js](#jspsych-text-timed)
+* [jspsych-text-timed.js](#jspsych-text-timed): timed version of jsPsych text display plugin
 
 <a name="surveytext-JM"></a>
 
