@@ -22,8 +22,8 @@ Used with jspsych-5.0.3
 | --- | --- | --- | --- |
 | trial | <code>Object</code> |  |  |
 | trial.question | <code>string</code> |  | Question prompt |
-| [trial.yesno] | <code>boolean</code> | <code>false</code> | Is this a yes or no question? If true, the trial will end when y/Y or n/N is pressed. |
+| [trial.yesno] | <code>boolean</code> | <code>false</code> | Is this a yes or no question? <br />If true, the trial will end when y/Y or n/N is pressed. |
 | [trial.id] | <code>string</code> | <code>&quot;&#x27;Q+index&#x27;&quot;</code> | Name this trial |
 | [trial.longText] | <code>boolean</code> | <code>false</code> | Do you want a full page text box for a long typed response? |
-| [trial.background] | <code>string</code> | <code>null</code> | Specify a background color (in css accepted format, e.g. hex), if you want to change it for the duration of the trial. If this option is used, put the following in on_finish in the trial object: <pre><code>on_finish: function () {        $('html').css("background-color", "");    },</code></pre> |
+| [trial.background] | <code>string</code> | <code>null</code> | Specify a background color (in css accepted format, e.g. hex), <br /> if you want to change it for the duration of the trial. <br />If this option is used, put the following in on_finish in the trial object: <pre><code>on_finish: function () {        $('html').css("background-color", "");    },</code></pre> |
 
