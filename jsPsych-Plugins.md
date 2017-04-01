@@ -1,3 +1,6 @@
+# Overview
+* [jspsych-plugin-surveytext-JM.js](#surveytext-JM): free response trials for long text or yes/no questions.
+
 <a name="surveytext-JM"></a>
 
 ## surveytext-JM : <code>jsPsych plugin</code>
