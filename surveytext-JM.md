@@ -1,13 +1,14 @@
 <a name="surveytext-JM"></a>
 
-## surveytext-JM : <code>object</code>
+## surveytext-JM : <code>jsPsych plugin</code>
 This jsPsych plugin is based on the original survey-text plugin.
 It captures free response text with a layout that is better suited for long
 input, or yes/no questions.
+
 By default, enter is used to submit a response.
+
 Used with jspsych-5.0.3
 
-**Kind**: global namespace  
 **Author**: jmildner@princeton.edu  
 <a name="surveytext-JM.surveytext_JM"></a>
 
